@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DJRuhan | Official Website</title>
+  <meta
+    name="description"
+    content="DJRuhan – multi-genre DJ playing Afro House, Tech House, Hip Hop, and Techno. Personal home for mixes, visuals, and booking."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="djruhan-styles.css" />
+  <link rel="stylesheet" href="djruhan-light.css" />
+</head>
+<body class="page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="#top">
+        <span class="site-header__logo-main">DJRuhan</span>
+        <span class="site-header__logo-tag">Official</span>
+      </a>
+
+      <button
+        class="site-header__toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="site-header__toggle-line"></span>
+        <span class="site-header__toggle-line"></span>
+      </button>
+
+      <nav
+        class="site-header__nav"
+        id="primary-nav"
+        aria-label="Primary"
+      >
+        <ul class="site-header__nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#mixes">Mixes</a></li>
+          <li><a href="#faves">DJRuhan Faves</a></li>
+          <li><a href="#visuals">Visuals</a></li>
+          <li><a href="#booking">Booking</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero js-reveal" id="hero" aria-labelledby="hero-title">
+      <div class="hero__gradient"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Afro House · Tech House · Hip Hop · Techno</p>
+          <h1 class="hero__title" id="hero-title">DJRuhan</h1>
+          <p class="hero__tagline">
+            Young multi-genre DJ blending Afro House, Tech House, Hip Hop and Techno into high-energy sets built to move rooms and rooftops.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#booking" class="btn btn--primary">Book DJRuhan</a>
+            <a href="#mixes" class="btn btn--ghost">Listen to latest mix</a>
+          </div>
+
+          <div class="hero__meta">
+            <p>
+              Based in <strong>[Your City]</strong> · Available for <strong>clubs</strong>,
+              <strong>rooftops</strong>, <strong>festivals</strong> and <strong>private events</strong>.
+            </p>
+            <p>Sound: <span class="hero__meta-highlight">Afro grooves, deep bass, emotional melodies.</span></p>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__visual-loop" aria-hidden="true">
+            <video
+              class="hero__video"
+              autoplay
+              loop
+              muted
+              playsinline
+              poster="assets/img/djruhan-sunset-session.jpg"
+            >
+              <source src="assets/video/hero-loop.mp4" type="video/mp4" />
+            </video>
+            <div class="hero__waveform">
+              <span class="hero__waveform-bar"></span>
+              <span class="hero__waveform-bar"></span>
+              <span class="hero__waveform-bar"></span>
+              <span class="hero__waveform-bar"></span>
+              <span class="hero__waveform-bar"></span>
+              <span class="hero__waveform-bar"></span>
+              <span class="hero__waveform-bar"></span>
+            </div>
+          </div>
+
+          <div class="hero__player">
+            <h2 class="section-label">Latest mix</h2>
+            <div class="embed embed--soundcloud">
+              <iframe
+                title="Latest DJRuhan mix – Afro / Tech House / Hip Hop"
+                loading="lazy"
+                src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/luk_music/sets/afro-house-2025-top-mix&color=%23391cff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
+              ></iframe>
+            </div>
+            <p class="hero__player-note">
+              Swap the SoundCloud URL in <code>index.html</code> to feature your latest Afro House, Tech House or Hip Hop set.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt js-reveal" id="bio">
+      <div class="container section__grid section__grid--bio">
+        <div>
+          <h2 class="section__title">About DJRuhan</h2>
+          <p class="section__lead">
+            This website is only about one DJ: <strong>DJRuhan</strong>. Your personal place
+            to show who you are, what you play, and the energy you bring to every set.
+          </p>
+        </div>
+        <div class="section__body">
+          <p>
+            DJRuhan is a young DJ who bounces between Afro House, Tech House, House, Hip Hop and Techno,
+            blending big club records with emotional tunes. Rooftop nights, private parties, college
+            shows and city-view apartments · every set is built to keep people locked in.
+          </p>
+          <p>
+            This is your personal project: mixes, photos, favourite tracks and playlists all in one
+            place so people can understand your sound and book you easily.
+          </p>
+          <ul class="bio-list">
+            <li><strong>Genres:</strong> Afro House, Tech House, House, Hip Hop, Techno</li>
+            <li><strong>Vibes:</strong> Groovy, percussive, emotional, late-night energy</li>
+            <li><strong>Perfect for:</strong> Rooftops, house parties, clubs, college fests</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section js-reveal" id="mixes">
+      <div class="container">
+        <header class="section__header">
+          <h2 class="section__title">Mixes by DJRuhan</h2>
+          <p class="section__lead">
+            Your own pieces: sessions and sets that show your sound.
+          </p>
+        </header>
+
+        <div class="mix-grid">
+          <article class="mix-card">
+            <div class="mix-card__thumb">
+              <img
+                src="assets/img/djruhan-rooftop-night.jpg"
+                loading="lazy"
+                alt="DJRuhan performing at a night rooftop party with red lighting"
+              />
+            </div>
+            <div class="mix-card__content">
+              <h3 class="mix-card__title">Rooftop Night Session</h3>
+              <p class="mix-card__meta">Afro House / Tech House · ~60 min</p>
+              <ul class="mix-card__tags">
+                <li>Afro House</li>
+                <li>Tech House</li>
+                <li>Rooftop</li>
+              </ul>
+              <div class="embed embed--soundcloud">
+                <iframe
+                  title="Rooftop Night Session – DJRuhan (Afro & Tech House)"
+                  loading="lazy"
+                  src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/housemusic-district/sets/afro-house-top-40-2025&color=%23391cff&auto_play=false&show_reposts=false"
+                ></iframe>
+              </div>
+            </div>
+          </article>
+
+          <article class="mix-card">
+            <div class="mix-card__thumb">
+              <img
+                src="assets/img/djruhan-sunset-session.jpg"
+                loading="lazy"
+                alt="DJRuhan playing at sunset on a rooftop with city skyline"
+              />
+            </div>
+            <div class="mix-card__content">
+              <h3 class="mix-card__title">Sunset Warm-Up</h3>
+              <p class="mix-card__meta">House / Melodic · ~50 min</p>
+              <ul class="mix-card__tags">
+                <li>Sunset</li>
+                <li>Melodic</li>
+                <li>Groove</li>
+              </ul>
+              <div class="embed embed--spotify">
+                <iframe
+                  title="Sunset Warm-Up – DJRuhan"
+                  loading="lazy"
+                  src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4dyzvuaRJ0n?utm_source=generator&theme=0"
+                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                ></iframe>
+              </div>
+            </div>
+          </article>
+
+          <article class="mix-card mix-card--text">
+            <div class="mix-card__content">
+              <h3 class="mix-card__title">Personal Project</h3>
+              <p class="mix-card__meta">
+                This site is just for DJRuhan · your own space to keep your best pieces.
+              </p>
+              <p>
+                Add new sets here whenever you want: apartment after-movies, rooftop recordings,
+                club nights or studio mixes that feel like you.
+              </p>
+              <a class="mix-card__cta" href="#booking">Ask about custom mixes →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt js-reveal" id="faves">
+      <div class="container">
+        <header class="section__header">
+          <h2 class="section__title">DJRuhan Faves</h2>
+          <p class="section__lead">
+            Famous tracks and playlists across your genres. Swap these for your true favourites any time.
+          </p>
+        </header>
+
+        <div class="mix-grid">
+          <article class="mix-card">
+            <div class="mix-card__content">
+              <h3 class="mix-card__title">Afro & Tech House</h3>
+              <p class="mix-card__meta">Groovy percussion, deep bass, rolling energy.</p>
+              <ul class="mix-card__tags">
+                <li>Afro</li>
+                <li>Groove</li>
+                <li>Rhythm</li>
+              </ul>
+              <p><strong>Example tracks:</strong></p>
+              <ul class="bio-list">
+                <li>"Mwaki (Kryder Remix)" – Zerb</li>
+                <li>"Akulalwa" – Caiiro</li>
+                <li>"Ye (Rampa Remix)" – Burna Boy</li>
+              </ul>
+              <div class="embed embed--spotify" style="margin-top:0.75rem;">
+                <iframe
+                  title="Afro & Tech House Faves – DJRuhan"
+                  loading="lazy"
+                  src="https://open.spotify.com/embed/playlist/37i9dQZF1DX0cZcNGB7uFy?utm_source=generator&theme=0"
+                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                ></iframe>
+              </div>
+            </div>
+          </article>
+
+          <article class="mix-card">
+            <div class="mix-card__content">
+              <h3 class="mix-card__title">House</h3>
+              <p class="mix-card__meta">Feel-good, bouncy, vocal and piano-driven tunes.</p>
+              <ul class="mix-card__tags">
+                <li>House</li>
+                <li>Feel-good</li>
+              </ul>
+              <p><strong>Example tracks:</strong></p>
+              <ul class="bio-list">
+                <li>"One More Time" – Daft Punk</li>
+                <li>"Losing It" – FISHER</li>
+                <li>"You Don't Know Me" – Jax Jones ft. RAYE</li>
+              </ul>
+              <div class="embed embed--spotify" style="margin-top:0.75rem;">
+                <iframe
+                  title="House Faves – DJRuhan"
+                  loading="lazy"
+                  src="https://open.spotify.com/embed/playlist/37i9dQZF1DX2TRYkJECvfC?utm_source=generator&theme=0"
+                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                ></iframe>
+              </div>
+            </div>
+          </article>
+
+          <article class="mix-card">
+            <div class="mix-card__content">
+              <h3 class="mix-card__title">Hip Hop</h3>
+              <p class="mix-card__meta">Bangers, classics, and modern trap influence.</p>
+              <ul class="mix-card__tags">
+                <li>Hip Hop</li>
+                <li>Club</li>
+              </ul>
+              <p><strong>Example tracks:</strong></p>
+              <ul class="bio-list">
+                <li>"SICKO MODE" – Travis Scott</li>
+                <li>"HUMBLE." – Kendrick Lamar</li>
+                <li>"God's Plan" – Drake</li>
+              </ul>
+              <div class="embed embed--spotify" style="margin-top:0.75rem;">
+                <iframe
+                  title="Hip Hop Faves – DJRuhan"
+                  loading="lazy"
+                  src="https://open.spotify.com/embed/playlist/37i9dQZF1DX0XUsuxWHRQd?utm_source=generator&theme=0"
+                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                ></iframe>
+              </div>
+            </div>
+          </article>
+
+          <article class="mix-card">
+            <div class="mix-card__content">
+              <h3 class="mix-card__title">Techno</h3>
+              <p class="mix-card__meta">Driving, late-night, warehouse and peak-time records.</p>
+              <ul class="mix-card__tags">
+                <li>Techno</li>
+                <li>Peak-time</li>
+              </ul>
+              <p><strong>Example tracks:</strong></p>
+              <ul class="bio-list">
+                <li>"Losing Control" – Chris Liebing</li>
+                <li>"Age of Love (Charlotte de Witte & Enrico Sangiuliano Remix)"</li>
+                <li>"The Bells" – Jeff Mills</li>
+              </ul>
+              <div class="embed embed--spotify" style="margin-top:0.75rem;">
+                <iframe
+                  title="Techno Faves – DJRuhan"
+                  loading="lazy"
+                  src="https://open.spotify.com/embed/playlist/37i9dQZF1DX6J5NfMJS675?utm_source=generator&theme=0"
+                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                ></iframe>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt js-reveal" id="visuals">
+      <div class="container">
+        <header class="section__header">
+          <h2 class="section__title">Visuals & Moments</h2>
+          <p class="section__lead">
+            Real photos from your life as a DJ – apartments, rooftops, events and sunsets.
+          </p>
+        </header>
+
+        <div class="gallery-grid" aria-label="Gallery of DJRuhan visuals">
+          <button
+            class="gallery-item"
+            type="button"
+            data-lightbox-target="assets/img/djruhan-apartment-session.jpg"
+            data-lightbox-alt="DJ performing indoors with city lights visible through large windows"
+          >
+            <img
+              src="assets/img/djruhan-apartment-session.jpg"
+              loading="lazy"
+              alt="DJ setup in an apartment with night city view"
+            />
+          </button>
+
+          <button
+            class="gallery-item"
+            type="button"
+            data-lightbox-target="assets/img/djruhan-rooftop-night.jpg"
+            data-lightbox-alt="DJ playing at a night rooftop party with red lighting and city in the background"
+          >
+            <img
+              src="assets/img/djruhan-rooftop-night.jpg"
+              loading="lazy"
+              alt="Rooftop DJ booth at night with red lights and city skyline"
+            />
+          </button>
+
+          <button
+            class="gallery-item"
+            type="button"
+            data-lightbox-target="assets/img/djruhan-event-closeup.jpg"
+            data-lightbox-alt="Close-up of a DJ controller on stage with crowd nearby"
+          >
+            <img
+              src="assets/img/djruhan-event-closeup.jpg"
+              loading="lazy"
+              alt="Close-up shot of a DJ controller on stage"
+            />
+          </button>
+
+          <button
+            class="gallery-item"
+            type="button"
+            data-lightbox-target="assets/img/djruhan-sunset-session.jpg"
+            data-lightbox-alt="DJ playing on a rooftop during sunset with orange sky and water below"
+          >
+            <img
+              src="assets/img/djruhan-sunset-session.jpg"
+              loading="lazy"
+              alt="Rooftop DJ setup during sunset over a lake and city"
+            />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section js-reveal" id="booking">
+      <div class="container section__grid section__grid--booking">
+        <div class="booking-copy">
+          <h2 class="section__title">Booking & Inquiries</h2>
+          <p class="section__lead">
+            Only for DJRuhan – use this form if you want the real person from this site at your event.
+          </p>
+          <p>
+            Share a few basic details and you'll get a personal reply with availability,
+            fee range and technical needs.
+          </p>
+
+          <div class="booking-contact">
+            <p><strong>Direct email:</strong></p>
+            <a
+              href="mailto:booking@djruhan.com?subject=Booking%20Request%20-%20DJRuhan"
+              class="booking-contact__link"
+            >
+              booking@djruhan.com
+            </a>
+            <p class="booking-contact__note">
+              The form below also opens your email app so you have a copy of everything you send.
+            </p>
+          </div>
+        </div>
+
+        <div class="booking-form-wrap">
+          <form
+            class="booking-form"
+            id="booking-form"
+            novalidate
+          >
+            <div class="form-field">
+              <label for="client-name">Your name *</label>
+              <input
+                id="client-name"
+                name="clientName"
+                type="text"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="client-name-error"
+              />
+              <p class="form-field__error" id="client-name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="client-email">Email *</label>
+              <input
+                id="client-email"
+                name="clientEmail"
+                type="email"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="client-email-error"
+              />
+              <p class="form-field__error" id="client-email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field form-field--split">
+              <div>
+                <label for="event-date">Event date</label>
+                <input
+                  id="event-date"
+                  name="eventDate"
+                  type="date"
+                  aria-describedby="event-date-error"
+                />
+                <p class="form-field__error" id="event-date-error" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="event-type">Event type</label>
+                <select
+                  id="event-type"
+                  name="eventType"
+                  aria-describedby="event-type-error"
+                >
+                  <option value="">Select an option</option>
+                  <option value="apartment">Apartment / living-room</option>
+                  <option value="rooftop">Rooftop</option>
+                  <option value="club">Club night</option>
+                  <option value="festival">Festival</option>
+                  <option value="private">Private event</option>
+                  <option value="other">Other</option>
+                </select>
+                <p class="form-field__error" id="event-type-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="event-details">Event details *</label>
+              <textarea
+                id="event-details"
+                name="eventDetails"
+                rows="4"
+                required
+                aria-required="true"
+                aria-describedby="event-details-error"
+                placeholder="Venue, capacity, timings, genres (Afro House / Tech House / Hip Hop / Techno), technical setup..."
+              ></textarea>
+              <p class="form-field__error" id="event-details-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="budget">Approximate budget (optional)</label>
+              <input
+                id="budget"
+                name="budget"
+                type="text"
+                aria-describedby="budget-error"
+                placeholder="e.g. 20,000-40,000 or 300-600 (local currency)"
+              />
+              <p class="form-field__error" id="budget-error" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn--primary btn--full" type="submit">
+              Submit booking request
+            </button>
+            <p class="booking-form__note">
+              You'll see a confirmation on this page and your email app will open with your request pre-filled.
+            </p>
+            <p
+              class="booking-form__success"
+              id="booking-success"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-label="Expanded media preview"
+  >
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__content">
+      <button
+        class="lightbox__close"
+        type="button"
+        aria-label="Close gallery item"
+        data-lightbox-close
+      >
+        &times;
+      </button>
+      <div class="lightbox__media" id="lightbox-media"></div>
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <p class="site-footer__logo">DJRuhan</p>
+        <p class="site-footer__text">
+          Multi-genre DJ shaping nights with Afro House, Tech House, House, Hip Hop &amp; Techno.
+        </p>
+      </div>
+      <div class="site-footer__social">
+        <p class="site-footer__label">Connect with DJRuhan</p>
+        <ul class="social-list">
+          <li>
+            <a
+              href="https://instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <span class="social-icon social-icon--ig" aria-hidden="true"></span>
+              <span class="social-label">Instagram</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://soundcloud.com/djruhan"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="SoundCloud"
+            >
+              <span class="social-icon social-icon--sc" aria-hidden="true"></span>
+              <span class="social-label">SoundCloud</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://youtube.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+            >
+              <span class="social-icon social-icon--yt" aria-hidden="true"></span>
+              <span class="social-label">YouTube</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="site-footer__meta">
+        <p>&copy; <span id="year"></span> DJRuhan. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="djruhan-site.js" defer></script>
+</body>
+</html>
